@@ -3,6 +3,8 @@ name = "loan-dossier-intake"
 version = "0.1.0"
 description = "Loan dossier intake: document classification and extraction with rule-based gating, policy question answering, and an evaluation harness"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [
     { name = "kinhdx", email = "kinhdx@gmail.com" }
 ]
